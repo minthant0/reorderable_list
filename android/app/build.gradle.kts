@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace = "com.reorderable.list.reorderable_list"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 35
     ndkVersion = "25.1.8937393"
 
     compileOptions {

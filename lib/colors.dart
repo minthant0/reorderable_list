@@ -2,8 +2,8 @@ import 'dart:ui';
 
 import 'package:flutter/material.dart';
 
-const primaryColor = Color.fromARGB(255, 13, 31, 35);
-const surfaceColor = Color(0xFF121212);
+const primaryColor = Color.fromARGB(255, 255, 255, 255);
+const surfaceColor = Color(0xFFFFFFFF);
 
 const textSecondaryLightColor = Color(0x99000000);
 
